@@ -65,3 +65,6 @@ This would allow things like user groups or companies trying to group together t
 
 *Add "source" to the comment info*
 Give a better idea of where the comment came from - website vs api
+
+*cron jobs for events on the site*
+Could send messages from queues, tweet about upcoming events, etc (system is in place, example exists)
