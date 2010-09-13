@@ -1,1 +1,5 @@
 Looking for more information on how to contribute? Read about it here (coming soon).
+
+h3. Mailing Lists
+
+"joindin-features":http://bit.ly/zend_joindin
