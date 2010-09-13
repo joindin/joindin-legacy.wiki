@@ -37,6 +37,18 @@ h3. Update to CodeIgniter 2.0
 
 p. In the next year the updated version of the CodeIgniter framework will be released. This update has some larger changes that will have to be considered in how the site currently functions. Changes will need to be made to accommodate this update with an emphasis on moving more towards features available in more current versions of PHP (including updates made in PHP 5.3). 
 
+h3. CSV Import
+
+p. Currently the import is XML with some quite strict format checking, but it would be nice to accept something simpler and more accessible by non-technical users.  Allow CSV format, tolerant of column headings, different encapsulation and different ordering.  Look out for a related bug as well.
+
+h3. Comment Source
+
+p. Similar to twitter which has "from Spaz" or "from web" we could add information about where a comment came from.  Since we have mostly the website and things which use the API, we could have API keys to be more specific about what was consuming the API, if those consumers wish.
+
+h3.  Tutorial/Documentation for event admins
+
+p. Add wiki pages for "howto" things.  The interface, especially on the admin side of things, is tricky.  Screenshots and lots of help needed :)
+
 h3.  OAuth Support
 
 p. Not fully specified how this will work but it would be great to have oauth integration for joind.in users.  Contributors for this feature very welcome!
@@ -45,8 +57,12 @@ h2. Distant Future Changes
 
 h3. Call for Papers
 
-Handle a call for papers process, speakers enter talks and just tick which ones they want to submit to the event, keeping their bio/photo/abstracts all in one place to reuse.
+p. Handle a call for papers process, speakers enter talks and just tick which ones they want to submit to the event, keeping their bio/photo/abstracts all in one place to reuse.
 
 h3.  Schedule Generation
 
-Print/output a timetable of the event, with favourite sessions marked
+p. Print/output a timetable of the event, with favourite sessions marked
+
+h3.  API Version 2
+
+p. The current API has no error handling, slightly interesting security, and frightening output handling.  The aim is to get the API stable and tested, and then replace it.
