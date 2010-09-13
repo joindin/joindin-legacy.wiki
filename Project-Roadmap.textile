@@ -12,7 +12,7 @@ h3. Full Data Download
 
 p. Easy way for event admins to pull out all the data on their event.  This includes talks, event comments, all the talk comments, and any voting.   Probably this will be available via a series of links (one for each data set) in the event admin area.
 
-h3. Joind.in JS Widget
+h3. Joind.in JS Widget (in progress!)
 
 Something you can feed a talk id into and drop into a page, to have it provide:
 * a login link or name label (or we could allow anonymous commenting, not sure)
