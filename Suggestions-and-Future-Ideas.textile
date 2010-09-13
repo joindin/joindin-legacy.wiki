@@ -8,3 +8,8 @@ Ex. they can see the last talk comments since they logged in/mark as read
 
 *Compare speakers?*
 Allow groups putting on a conference to quickly and easily get feedback on a set of speakers - comparing them on number of talks, number of comments, quality of comments and rankings.
+
+*Reoccurring events*
+like user groups or monthly meetings...set it up once, forget about it
+* create all events when the setup is done
+* create them based on the reoccurence (start of the month, start of the week, etc)
