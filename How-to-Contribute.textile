@@ -2,4 +2,9 @@ Looking for more information on how to contribute? Read about it here (coming so
 
 h3. Mailing Lists
 
-"joindin-features":http://bit.ly/zend_joindin
+"joindin-features":http://groups.google.com/group/joindin-features
+
+test
+
+"joindin-developers":http://groups.google.com/group/joindin-developers
+"joindin-features":http://groups.google.com/group/joindin-announce
