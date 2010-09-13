@@ -1,4 +1,4 @@
-*Please Note*: You can find the latest revision the test site is on by viewing: "http://test.joind.in/revision.txt":http://test.joind.in/revision.tx
+*Please Note*: You can find the latest revision the test site is on by viewing: "http://test.joind.in/revision.txt":http://test.joind.in/revision.txt
 
 To keep a bit of consistency in the bug fixing for the project, here's a few guidelines to follow:
 
