@@ -62,3 +62,6 @@ Some events have requested the option to have a custom size on their image rathe
 
 *Add in grouping/tagging functionality*
 This would allow things like user groups or companies trying to group together their events. Easier than categories?
+
+*Add "source" to the comment info*
+Give a better idea of where the comment came from - website vs api
