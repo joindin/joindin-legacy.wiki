@@ -21,6 +21,18 @@ Something you can feed a talk id into and drop into a page, to have it provide:
 * link to more comments
 * "powered by joind.in"
 
+h3. Improved Session Voting
+
+p. Currently the session voting is kind of a hack on the comments functionality and it guesses on whether we are before or after the session to decide which is which.  This will be removed and a separate comment module added.  For sessions where voting is allowed, the talks will show up and down indicators and how many of each have been received, as well as the overall score.  The voting can be closed (visible but no further votes allowed) or removed at any point.  Bear in mind that we might want to vote on CfP submissions at a later date!
+
+h3. Now and Next
+
+A bookmarkable page, per event, designed to be used while the event is on to show what is on now and in which track, and what is on next, and in which track.  The iphone app already has this feature, but it would be nice to make it available generally.
+
+h3. Favourite Sessions
+
+A first step towards a customised timetable, allow users to mark sessions they are interested in, and display these as highlighted on the event screen, on the talks list, on the now/next view if there is one, and return this information over the API as a talk property for logged-in users.
+
 h3. Update to CodeIgniter 2.0
 
 p. In the next year the updated version of the CodeIgniter framework will be released. This update has some larger changes that will have to be considered in how the site currently functions. Changes will need to be made to accommodate this update with an emphasis on moving more towards features available in more current versions of PHP (including updates made in PHP 5.3). 
