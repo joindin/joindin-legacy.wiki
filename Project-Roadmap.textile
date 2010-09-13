@@ -1,6 +1,6 @@
 h2. Introduction
 
-p. This roadmap defines the planned functionality and features of the Joind.in core code for future updates of the site. This roadmap will cover the updates to be more for the next year, from May 2010 through May 2011. Schedule details will not be included for the first drafts of their document as priorities have not been set for all items on the list. When the order has been completed this page will be updated with that list.
+p. This roadmap defines the planned functionality and features of the Joind.in core code for future updates of the site. It is not in order, although "Upcoming Changes" are things we can imagine doing within about a year, and "Distant Future Changes" are just that, things that have many dependencies, involve a lot of change, or otherwise aren't happening soon.
 
 h2. List of Upcoming Changes
 
@@ -13,3 +13,13 @@ p. One feature that's been requested and would be extremely beneficial for the s
 h3. Update to CodeIgniter 2.0
 
 p. In the next year the updated version of the CodeIgniter framework will be released. This update has some larger changes that will have to be considered in how the site currently functions. Changes will need to be made to accommodate this update with an emphasis on moving more towards features available in more current versions of PHP (including updates made in PHP 5.3). 
+
+h2. Distant Future Changes
+
+h3. Call for Papers
+
+Handle a call for papers process, speakers enter talks and just tick which ones they want to submit to the event, keeping their bio/photo/abstracts all in one place to reuse.
+
+h3.  Schedule Generation
+
+Print/output a timetable of the event, with favourite sessions marked
