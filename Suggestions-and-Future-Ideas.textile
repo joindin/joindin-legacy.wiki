@@ -1,0 +1,4 @@
+Here's a few of the things that have been either suggested or have come from my mind for future improvements to the site:
+
+*"I'm Attending" for sessions*
+Add a button/feature allowing attendees to plan out their schedule (similar to the DreamSchedule thing ZendCon used)
