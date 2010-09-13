@@ -44,27 +44,36 @@ dropdown to allow for other search methods?
 
 *Add thumbnails to speaker profile pages*
 To make viewing the uploaded image easier
+[added 05.22.2010]
 
 *Accept CSV import for event import information*
 Right now it's only an XML-based upload. CSV would allow a wider audience to be able to import their sessions
+[added 05.22.2010]
 
 *Linking sessions to tweets*
 Somehow matching up sessions to the tweets that are set during/after an event to their sessions. Special hashtags maybe?
+[added 05.22.2010]
 
 *Setting that would allow sharing of slides even when event is private*
 Makes sharing the content of the session easy for those that weren't invited
+[added 05.22.2010]
 
 *Allow speakers to contact commentors*
 This would give speakers a direct feedback tool to ask questions if they don't want it to be a public comment
+[added 05.22.2010]
 
 *Cropping tool/Different sizing for event image upload*
 Some events have requested the option to have a custom size on their image rather than the current forced size. Having a tool to allow cropping might help with that (javascript-based I assume)
+[added 05.22.2010]
 
 *Add in grouping/tagging functionality*
 This would allow things like user groups or companies trying to group together their events. Easier than categories?
+[added 05.22.2010]
 
 *Add "source" to the comment info*
 Give a better idea of where the comment came from - website vs api
+[added 05.22.2010]
 
 *cron jobs for events on the site*
 Could send messages from queues, tweet about upcoming events, etc (system is in place, example exists)
+[added 05.22.2010]
