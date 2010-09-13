@@ -36,7 +36,14 @@ Create a way for people who are giving a talk at an unlisted event can send an "
 
 *Send to Twitter when...*
 * A new event is approved
+* Message sent to user's account when they comment on a session
 
 *sorting on search results*
 by default, order by date
 dropdown to allow for other search methods?
+
+*Add thumbnails to speaker profile pages*
+To make viewing the uploaded image easier
+
+*Accept CSV import for event import information
+Right now it's only an XML-based upload. CSV would allow a wider audience to be able to import their sessions
