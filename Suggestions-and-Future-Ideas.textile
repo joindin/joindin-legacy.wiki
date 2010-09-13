@@ -93,3 +93,7 @@ When creating a talk, it would be awesome if you could add a speaker email field
 *Show attendance on dashboard*
 Show if a user marked themselves as attending for future and previous events (on the user's public profile page too?)
 [added 07.20.2010]
+
+*Treat an Event like a Talk*
+Allow an event that's only one session to have the talk rating features
+[added 08.10.2010]
