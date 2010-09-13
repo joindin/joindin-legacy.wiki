@@ -1,3 +1,5 @@
+*Please Note*: You can find the latest revision the test site is on by viewing: "http://test.joind.in/revision.txt":http://test.joind.in/revision.tx
+
 To keep a bit of consistency in the bug fixing for the project, here's a few guidelines to follow:
 
 * If you're fixing a bug from our issues list, start the commit message with "GH-Issue #<num>" where <num> is the issue number. This will help us keep track of which issues need to be closed.
