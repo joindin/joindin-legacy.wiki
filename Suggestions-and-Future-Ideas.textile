@@ -2,3 +2,9 @@ Here's a few of the things that have been either suggested or have come from my 
 
 *"I'm Attending" for sessions*
 Add a button/feature allowing attendees to plan out their schedule (similar to the DreamSchedule thing ZendCon used)
+
+*Speaker summary page addition*
+Ex. they can see the last talk comments since they logged in/mark as read
+
+*Compare speakers?*
+Allow groups putting on a conference to quickly and easily get feedback on a set of speakers - comparing them on number of talks, number of comments, quality of comments and rankings.
