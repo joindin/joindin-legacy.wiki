@@ -3,8 +3,10 @@ Looking for more information on how to contribute? Read about it here (coming so
 h3. Mailing Lists
 
 "joindin-features":http://groups.google.com/group/joindin-features
-
-test
+The features mailing list is the most general of the mailing lists. It gives those interested in the project a good place for open discussion on general topics and ideas that might pop up. Everyone is free to post to this list.
 
 "joindin-developers":http://groups.google.com/group/joindin-developers
+The developers list gives those working with the backend code of the site a place to hash out ideas and talk about the things their working on. Anyone can post to this list - it's not just restricted to developers....all ideas are welcome.
+
 "joindin-features":http://groups.google.com/group/joindin-announce
+This is the "official" mailing list for the site. Subscribers will get announcements about updates and new features that the site might be going through. Major changes or updates about the site will be shared on this list.
