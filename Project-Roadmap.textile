@@ -8,6 +8,8 @@ h3. Branded Sites
 
 p. One feature that's been requested and would be extremely beneficial for the site (and the events using it) is the ability to "skin" the site to match their organization's look and feel without losing the features that come with Joind.in. This update involves making the layout more modular and simpler to drop in a style and go with it. First versions of this change will allow for simpler updates to the layout, but future versions could include more control over the full layout of the page.
 
+* **Rework of Views** Included in this update is a rework of the current view system to make the layout handling more modular. Currently the only true modular component are the sidebar boxes, making it easier to swap out different types of content. This will be expanded to the rest of the pages especially the talk and event detail pages.
+
 h3. Update to CodeIgniter 2.0
 
 p. In the next year the updated version of the CodeIgniter framework will be released. This update has some larger changes that will have to be considered in how the site currently functions. Changes will need to be made to accommodate this update with an emphasis on moving more towards features available in more current versions of PHP (including updates made in PHP 5.3). 
