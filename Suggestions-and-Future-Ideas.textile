@@ -77,3 +77,7 @@ Give a better idea of where the comment came from - website vs api
 *cron jobs for events on the site*
 Could send messages from queues, tweet about upcoming events, etc (system is in place, example exists)
 [added 05.22.2010]
+
+*Schedule Builder*
+Allow attendees to create their schedule for the event, allow sharing/showing their schedule publicly, allow speaker to see potential attendee list and ability to print schedule in PDF format.
+[added 05.27.2010]
