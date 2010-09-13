@@ -1,4 +1,8 @@
-Looking for more information on how to contribute? Read about it here (coming soon).
+Looking for more information on how to contribute? There's lots of different ways you can help out on the project even if you're not a developer!
+
+h3. Fixing Bugs
+
+You can find out more specifics on this topic on "this page of the wiki":http://wiki.github.com/enygma/joind.in/fixing-bugs
 
 h3. Mailing Lists
 
@@ -10,3 +14,13 @@ The developers list gives those working with the backend code of the site a plac
 
 "joindin-features":http://groups.google.com/group/joindin-announce
 This is the "official" mailing list for the site. Subscribers will get announcements about updates and new features that the site might be going through. Major changes or updates about the site will be shared on this list.
+
+h3. Other Projects
+
+If you're interested in other Joind.in-related projects that might be a better fit for you, check out these:
+
+"Zend Services API":http://github.com/farrelley/joind.in-api-client
+Created by Shaun Farrell
+
+"Joind.in Android App":http://github.com/jaytaph/Joind.in-android-app
+Created by Joshua Thijssen
