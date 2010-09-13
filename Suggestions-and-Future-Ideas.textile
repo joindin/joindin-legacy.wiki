@@ -19,3 +19,24 @@ In addition to the general ranking, possibility for an additional set of answers
 
 *Enhancements to the tracks functionality*
 A few extra things: some way to assign tracks to sessions more than one at a time - update the XML import to support optional tracks
+
+*Page for group (ex user group) to post talk ideas for voting, etc*
+Hey... just a quick question/suggestion for joind.in. I saw the PHPBenelux and was wondering if you could set up user groups like you do conferences, so that the group has a single page that lists talks for multiple dates and people can vote on them?
+
+*Flickr integration*
+Based on the tags defined by the event admins, fetches the related images from flickr and thumbnails them into a cache directory (based on the event ID).
+$tag='phptek'; $url='http://api.flickr.com/services/feeds/photos_public.gne?tags='.$tag.'&lang=en-us&format=rss_200';
+Multiple tags at once? Slider slideshow?
+
+*Add pagination on the (web page) View All Events*
+Ajax-loaded contents pulled from the API (would require the API getList for events to support pagination too)
+
+*Create "you should look into..." notification*
+Create a way for people who are giving a talk at an unlisted event can send an "official email" to the event's staff and let them know about Joind.in
+
+*Send to Twitter when...*
+* A new event is approved
+
+*sorting on search results*
+by default, order by date
+dropdown to allow for other search methods?
