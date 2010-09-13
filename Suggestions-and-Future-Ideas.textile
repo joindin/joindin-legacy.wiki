@@ -45,5 +45,11 @@ dropdown to allow for other search methods?
 *Add thumbnails to speaker profile pages*
 To make viewing the uploaded image easier
 
-*Accept CSV import for event import information
+*Accept CSV import for event import information*
 Right now it's only an XML-based upload. CSV would allow a wider audience to be able to import their sessions
+
+*Linking sessions to tweets*
+Somehow matching up sessions to the tweets that are set during/after an event to their sessions. Special hashtags maybe?
+
+*Setting that would allow sharing of slides even when event is private*
+Makes sharing the content of the session easy for those that weren't invited
