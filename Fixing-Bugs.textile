@@ -1,9 +1,9 @@
 To keep a bit of consistency in the bug fixing for the project, here's a few guidelines to follow:
 
-# If you're fixing a bug from our issues list, start the commit message with "GH-Issue #<num>" where <num> is the issue number. This will help us keep track of which issues need to be closed.
+* If you're fixing a bug from our issues list, start the commit message with "GH-Issue #<num>" where <num> is the issue number. This will help us keep track of which issues need to be closed.
 
-# If you do close an item from the Issues list, be sure to let us know in the pull request.
+* If you do close an item from the Issues list, be sure to let us know in the pull request.
 
-# If the bug fix is something not on the issues list, still mention the problem in the commit message
+* If the bug fix is something not on the issues list, still mention the problem in the commit message
 
 If the bug fix is large enough to cause issues with the majority of developers (i.e. a change in the config file), please notify the developers mailing list (http://groups.google.com/group/joindin-developers) with complete information.
