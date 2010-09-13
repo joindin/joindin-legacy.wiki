@@ -2,7 +2,7 @@ Joind.in provides the missing link between the people attending a conference and
 
 Joind.in also has something to offer the speakers - you can track your record across the conferences and see how changes in your talk might have made a difference in your ratings.
 
-[[Suggestions & Future Ideas]]
+[[Suggestions and Future Ideas]]
 ---------
 
 h3. FAQs
