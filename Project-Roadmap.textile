@@ -12,6 +12,15 @@ h3. Full Data Download
 
 p. Easy way for event admins to pull out all the data on their event.  This includes talks, event comments, all the talk comments, and any voting.   Probably this will be available via a series of links (one for each data set) in the event admin area.
 
+h3. Joind.in JS Widget
+
+Something you can feed a talk id into and drop into a page, to have it provide:
+* a login link or name label (or we could allow anonymous commenting, not sure)
+* comment box and rating picker
+* comment count for this talk
+* link to more comments
+* "powered by joind.in"
+
 h3. Update to CodeIgniter 2.0
 
 p. In the next year the updated version of the CodeIgniter framework will be released. This update has some larger changes that will have to be considered in how the site currently functions. Changes will need to be made to accommodate this update with an emphasis on moving more towards features available in more current versions of PHP (including updates made in PHP 5.3). 
