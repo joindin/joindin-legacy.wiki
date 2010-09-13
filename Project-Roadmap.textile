@@ -23,7 +23,7 @@ Something you can feed a talk id into and drop into a page, to have it provide:
 
 h3. Improved Session Voting
 
-p. Currently the session voting is kind of a hack on the comments functionality and it guesses on whether we are before or after the session to decide which is which.  This will be removed and a separate comment module added.  For sessions where voting is allowed, the talks will show up and down indicators and how many of each have been received, as well as the overall score.  The voting can be closed (visible but no further votes allowed) or removed at any point.  Bear in mind that we might want to vote on CfP submissions at a later date!
+p. Session voting has been removed and needs implementing as an independent module.  For sessions where voting is allowed, the talks will show up and down indicators and how many of each have been received, as well as the overall score.  The voting can be closed (visible but no further votes allowed) or removed at any point.  Bear in mind that we might want to vote on CfP submissions at a later date!  We might want to ask whether up/down is the right kind of voting or if we might also want postive-only or even numbered scores, although that could be distinctly overkill to have all of them.
 
 h3. Now and Next
 
