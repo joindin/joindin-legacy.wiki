@@ -11,3 +11,6 @@ A: It's simple really - not only did the idea evolve out of a community (the PHP
 
 *Q: Why did you choose CodeIgniter over something like the Zend Framework (or one of tons of others out there)?*
 A: CodeIgniter was selected for two reasons - it's simple nature and how this nature makes it easier for other developers to get in on the process. The learning curve for CodeIgniter is pretty flat - even people without much experience in MVC frameworks can pick it up in no time. There's been a few challenges along the way that other frameworks might have made easier, but noting that hasn't been overcome.
+
+*Q: How can I help?*
+A: If you're looking to get into helping with the source, getting started is simple! Once you've pulled down the source from github and configured it (look in the "doc" directory for the README) for your local environment you can go one of two ways - you can either just start poking around the code and start adding and fixing or, if you're looking for things to directly help with, check out our "(classname)Issues List(title tooltip)":http://github.com/enygma/joind.in/issues
