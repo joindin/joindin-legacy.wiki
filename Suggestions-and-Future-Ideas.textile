@@ -89,3 +89,7 @@ It would be really nice to have a link next to the "create new talk" link that c
 *Email Speaker when their Talk is Added*
 When creating a talk, it would be awesome if you could add a speaker email field and a checkbox to automatically email that speaker once the talk is created. I had to manually write 21 emails asking each speaker to claim their talk last night. I think this could easily be automated.
 [added 05.31.2010]
+
+*Show attendance on dashboard*
+Show if a user marked themselves as attending for future and previous events (on the user's public profile page too?)
+[added 07.20.2010]
