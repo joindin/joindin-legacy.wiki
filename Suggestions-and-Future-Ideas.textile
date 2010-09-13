@@ -16,3 +16,6 @@ like user groups or monthly meetings...set it up once, forget about it
 
 *customizable feedback form?*
 In addition to the general ranking, possibility for an additional set of answers to be asked for the event feedback. Not sure how useful this might be, but recording the issue
+
+*Enhancements to the tracks functionality*
+A few extra things: some way to assign tracks to sessions more than one at a time - update the XML import to support optional tracks
