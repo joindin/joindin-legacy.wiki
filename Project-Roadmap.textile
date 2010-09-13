@@ -65,4 +65,4 @@ p. Print/output a timetable of the event, with favourite sessions marked
 
 h3.  API Version 2
 
-p. The current API has no error handling, slightly interesting security, and frightening output handling.  The aim is to get the API stable and tested, and then replace it.
+p. The current API has no error handling, slightly interesting security, and frightening output handling.  The aim is to get the API stable and tested, and then replace it.  Pagination for potentially large result sets would be a nice addition
