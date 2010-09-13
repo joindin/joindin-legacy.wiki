@@ -59,3 +59,6 @@ This would give speakers a direct feedback tool to ask questions if they don't w
 
 *Cropping tool/Different sizing for event image upload*
 Some events have requested the option to have a custom size on their image rather than the current forced size. Having a tool to allow cropping might help with that (javascript-based I assume)
+
+*Add in grouping/tagging functionality*
+This would allow things like user groups or companies trying to group together their events. Easier than categories?
