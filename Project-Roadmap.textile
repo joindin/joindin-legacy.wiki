@@ -37,10 +37,6 @@ h3. Update to CodeIgniter 2.0
 
 p. In the next year the updated version of the CodeIgniter framework will be released. This update has some larger changes that will have to be considered in how the site currently functions. Changes will need to be made to accommodate this update with an emphasis on moving more towards features available in more current versions of PHP (including updates made in PHP 5.3). 
 
-h3. CSV Import
-
-p. Currently the import is XML with some quite strict format checking, but it would be nice to accept something simpler and more accessible by non-technical users.  Allow CSV format, tolerant of column headings, different encapsulation and different ordering.  Look out for a related bug as well.
-
 h3. Comment Source
 
 p. Similar to twitter which has "from Spaz" or "from web" we could add information about where a comment came from.  Since we have mostly the website and things which use the API, we could have API keys to be more specific about what was consuming the API, if those consumers wish.
@@ -51,7 +47,7 @@ p. Add wiki pages for "howto" things.  The interface, especially on the admin si
 
 h3.  OAuth Support
 
-p. Not fully specified how this will work but it would be great to have oauth integration for joind.in users.  Contributors for this feature very welcome!
+p. A future API version will support OAuth for all calls which require authentication (much of the API is public so doesn't need auth).  At the same time we'll introduce API keys (implied by consumer keys in OAuth).  An important consideration is the use that the site makes of the API and how to handle auth for that.
 
 h2. Distant Future Changes
 
