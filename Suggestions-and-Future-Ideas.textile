@@ -46,10 +46,6 @@ dropdown to allow for other search methods?
 To make viewing the uploaded image easier
 [added 05.22.2010]
 
-*Accept CSV import for event import information*
-Right now it's only an XML-based upload. CSV would allow a wider audience to be able to import their sessions
-[added 05.22.2010]
-
 *Linking sessions to tweets*
 Somehow matching up sessions to the tweets that are set during/after an event to their sessions. Special hashtags maybe?
 [added 05.22.2010]
