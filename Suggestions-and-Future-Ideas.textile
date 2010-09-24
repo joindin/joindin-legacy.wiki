@@ -93,3 +93,7 @@ Show if a user marked themselves as attending for future and previous events (on
 *Treat an Event like a Talk*
 Allow an event that's only one session to have the talk rating features
 [added 08.10.2010]
+
+*User Group Pages*
+Allow User groups to set up a page for talks.  Like an event but for user groups.  Could have other user group specific information on it.
+[added 09.24.2010]
