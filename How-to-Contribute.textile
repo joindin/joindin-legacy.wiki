@@ -2,7 +2,7 @@ Looking for more information on how to contribute? There's lots of different way
 
 h3. Fixing Bugs
 
-You can find out more specifics on this topic on "this page of the wiki":http://wiki.github.com/enygma/joind.in/fixing-bugs
+You can find out more specifics on this topic on "this page of the wiki":http://github.com/joindin/joind.in/wiki/Fixing-Bugs
 
 h3. Mailing Lists
 
