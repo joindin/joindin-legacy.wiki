@@ -2,6 +2,8 @@
 In this guide, we'll show you the steps you'll need to take to contribute code back to the Joind.in project. These are
 just some simple rules to follow to make things run a bit smoother when we integrate your code. So, without further ado...
 
+Looking for a quick and dirty version? [[[Check this out|How to Contribute - Code (Quick Guide)]]
+
 **1. Get the latest code from Github**
 
 You'll need to understand a little bit about how git works before this step (if you need an introduction guide, Github [[has a good one|http://learn.github.com/p/intro.html]] you can learn from). Know the basics already? Awesome - let's get going! Now, you'll want to make your own sandbox to do some of your development in. Github makes this super sumple - just fork it. If you visit the main Joind.in repo page, you just click that handy "Fork" button and you'll have your own repository.
