@@ -4,7 +4,7 @@ Joind.in also has something to offer the speakers - you can track your record ac
 
 [[Suggestions and Future Ideas]]
 
-[[How To Contribute Code]]
+***[[How To Contribute Code]]***
 ---------
 
 h3. FAQs
