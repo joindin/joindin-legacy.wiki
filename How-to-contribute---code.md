@@ -2,7 +2,7 @@
 In this guide, we'll show you the steps you'll need to take to contribute code back to the Joind.in project. These are
 just some simple rules to follow to make things run a bit smoother when we integrate your code. So, without further ado...
 
-Looking for a quick and dirty version? [[Check this out|How to Contribute - Code (Quick Guide)]]
+*Looking for a quick and dirty version? [[Check this out|How to Contribute - Code (Quick Guide)]]*
 
 **1. Get the latest code from Github**
 
