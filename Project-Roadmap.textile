@@ -49,6 +49,10 @@ h3.  OAuth Support
 
 p. A future API version will support OAuth for all calls which require authentication (much of the API is public so doesn't need auth).  At the same time we'll introduce API keys (implied by consumer keys in OAuth).  An important consideration is the use that the site makes of the API and how to handle auth for that.
 
+h3.  Tagging to Group Events
+
+p. Add tags for events, so that user groups can have tags and so group their events together.  Need to add a way of filtering the events list by a tag too - this feature comes out of the "User Group Pages" thread on the features mailing list.
+
 h2. Distant Future Changes
 
 h3. Call for Papers
