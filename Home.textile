@@ -18,6 +18,9 @@ A: CodeIgniter was selected for two reasons - it's simple nature and how this na
 *Q: How can I help?*
 A: If you're looking to get into helping with the source, getting started is simple! Once you've pulled down the source from github and configured it (look in the "doc" directory for the README) for your local environment you can go one of two ways - you can either just start poking around the code and start adding and fixing or, if you're looking for things to directly help with, check out our "(classname)Issues List(title tooltip)":http://github.com/enygma/joind.in/issues
 
+*Q: What coding standard is used?*
+A: We are in the process of converting our code to the PEAR Coding Standard (http://pear.php.net/manual/en/standards.php). This is a widely adopted standard which is supported by many tools and IDEs.
+
 *Q: Where can I get involved?*
 A: We have a few places you can get involved and see what's going on with the projects. There's three mailing lists for different aspects of the site: [[joindin-developers|http://groups.google.com/group/joindin-developers]], [[joindin-announce|http://groups.google.com/group/joindin-announce]] and [[joindin-features|http://groups.google.com/group/joindin-features]], There's also an IRC channel on the *Freenode.net* network where other developers come to talk - *#joind.in*.
 
