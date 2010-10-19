@@ -4,7 +4,7 @@ p. This roadmap defines the planned functionality and features of the Joind.in c
 
 h2. List of Upcoming Changes
 
-h3. Branded Sites (in progress!)
+h3. Branded Sites (in progress! - Chris)
 
 p. Allowing subdomains of joind.in to be branded as "mini sites" for individual events.  This means flexible templating to support simple skin changes, with a CSS file and logo that can be changed to match event branding - and at the other end of the scale the option to replace templates if required to affect layout, using partial views.
 
@@ -12,7 +12,7 @@ h3. Full Data Download
 
 p. Easy way for event admins to pull out all the data on their event.  This includes talks, event comments, all the talk comments, and any voting.   Probably this will be available via a series of links (one for each data set) in the event admin area.
 
-h3. Joind.in JS Widget (in progress!)
+h3. Joind.in JS Widget (in progress!) - Chris
 
 Something you can feed a talk id into and drop into a page, to have it provide:
 * a login link or name label (or we could allow anonymous commenting, not sure)
@@ -52,6 +52,10 @@ p. A future API version will support OAuth for all calls which require authentic
 h3.  Tagging to Group Events
 
 p. Add tags for events, so that user groups can have tags and so group their events together.  Need to add a way of filtering the events list by a tag too - this feature comes out of the "User Group Pages" thread on the features mailing list.
+
+h3.  Anonymous Commenters Cannot Rate Talks
+
+p. Due to abuse of the anonymous commenting feature, we will alter this so that unauthorised users can comment but not rate talks.  As well as adding this on the comments page, we need to take this into account everywhere that the comments or their totals are used on the site.  The API accepts commenting and displays talk ratings and comments, so this will also need update.  Our API consumers also need to be notified and those applications updated.
 
 h2. Distant Future Changes
 
