@@ -1,4 +1,4 @@
-###How To Contruibute - Code
+###How To Contribute - Code
 In this guide, we'll show you the steps you'll need to take to contribute code back to the Joind.in project. These are
 just some simple rules to follow to make things run a bit smoother when we integrate your code. So, without further ado...
 
@@ -47,14 +47,24 @@ git branch my_new_code   (makes a new branch called my_new_code)
 git branch checkout my_new_code
 ```
 
-Easy, right? Like magic you have a new branch to write your bugfix or update in and it's isolated from the main line of your code. If you're working on an issue in the Issues list for the main Joind.in repo, my should use the naming convention "gh-issue-[num]" for your branch name - that makes it super simple for us to know what's in there.
+Easy, right? Like magic you have a new branch to write your bugfix or update in and it's isolated from the main line of your code. If you're working on an issue in the Issues list for the main Joind.in repo, use the naming convention "joindin-[issue-num]" for your branch name - that makes it super simple for us to know what's in there.
+
+**3a. Database Patches
+
+If you need to include a new patch, then create the SQL needed and add it to the next patch number in the /doc/db directory.  You need to include a line that looks like this:
+
+```sql
+INSERT INTO patch_history SET patch_number = 17;  
+```
+
+The number in that line should match the filename of your new patch number.
 
 **4. Push your code and make a pull request**
 
 When you're done making your changes, you'll need to push up your changes to your fork so we can grab them. With them all checked in, push them:
 
 ```bash
-git push origin gh-issue-42
+git push origin joindin-42
 ```
 
 This pushes everything in that branch up. Then you can go back over to the main Joind.in repo and issue a Pull Request (see that handy button in the top right? That's it!)
@@ -62,4 +72,4 @@ This pushes everything in that branch up. Then you can go back over to the main 
 That lets us know that there's something new from you that needs to be pulled in. We'll review it and get back to you about it if we have any questions. Otherwise, we'll integrate it and let you know when it's in!
 
 **The End***
-Hope this guide helps you get started in contributing to the Joind.in project! If you still have questions, don't hesitate to send an email over to info@joind.in and we'll get back to you.
+Hope this guide helps you get started in contributing to the Joind.in project! If you still have questions, don't hesitate to send an email over to info@joind.in and we'll get back to you.  You can also grab us on IRC - we're in #joind.in on freenode
