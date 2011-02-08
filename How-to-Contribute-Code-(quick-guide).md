@@ -18,14 +18,14 @@ git remote add joindin-master git://github.com/joindin/joind.in.git
 Branches are a key part to how our project pulls in changes, so be sure when you're making branches, you name them after the bug you're working on. For example, if you're hacking away on Issue #42:
 
 ```bash
-git branch gh-issue-42
-git checkout gh-issue-42
+git branch joindin-42
+git checkout joindin-42
 ```
 
 Then, when you're ready to push those changes:
 
 ```bash
-git push origin gh-issue-42
+git push origin joindin-42
 ```
 
 ***4. Send us a pull request***
