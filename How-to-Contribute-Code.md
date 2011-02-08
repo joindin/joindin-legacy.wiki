@@ -49,7 +49,7 @@ git branch checkout my_new_code
 
 Easy, right? Like magic you have a new branch to write your bugfix or update in and it's isolated from the main line of your code. If you're working on an issue in the Issues list for the main Joind.in repo, use the naming convention "joindin-[issue-num]" for your branch name - that makes it super simple for us to know what's in there.
 
-**3a. Database Patches
+**3a. Database Patches**
 
 If you need to include a new patch, then create the SQL needed and add it to the next patch number in the /doc/db directory.  You need to include a line that looks like this:
 
