@@ -7,6 +7,8 @@ If you have bugs to report, then get over to our issue tracker at [[http://joind
 [[Suggestions and Future Ideas]]
 
 **[[How To Contribute Code]]**
+
+**[[Project Roadmap]]**
 ---------
 
 h3. FAQs
