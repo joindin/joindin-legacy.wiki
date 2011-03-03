@@ -40,7 +40,7 @@ When adding features or bug fixes, please create a separate branch for each chan
 ```bash
 git branch   (lists your current branches)
 git branch my_new_code   (makes a new branch called my_new_code)
-git branch checkout my_new_code
+git checkout my_new_code
 ```
 
 If you're working on an issue in the Issues list for the main Joind.in repo, use the naming convention "joindin-[issue-num]" for your branch name to help us keep track of what your patch actually fixes
