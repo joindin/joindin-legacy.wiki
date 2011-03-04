@@ -20,7 +20,7 @@ This will give you a directory called "joind.in" on your local machine with the 
 One thing you'll need to do to make things easier to integrate and keep up to date in your fork is to add the main Joind.in repo as a remote reference. This way you can fetch the latest code from the production version and integrate it. So, here's how to set that up:
 
 ```bash
-git remote add git://github.com/joindin/joind.in.git joindin-main
+git remote add joindin-main https://github.com/joindin/joind.in.git
 git remote   (this will list out your remotes, showing the new one we added)
 ```
 
