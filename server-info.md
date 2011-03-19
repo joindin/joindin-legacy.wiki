@@ -1,13 +1,18 @@
 This page details the configuration, setup and various paths for the server belonging to the joind.in project (178.208.42.30, generously provided by Combell!) It does not contain security details.
 
 ## System Information
-Platform: Debian Squeeze
-PHP Version: 5.3.3
+* Platform: Debian Squeeze
+* PHP Version: 5.3.3
 
 ## Packages Added
-php-pear
-php5-dev
-sudo
+
+### From Apt
+* php-pear
+* php5-dev
+* sudo
+
+### From Pear
+* xdebug
 
 ## Shell accounts
 ccornutt
