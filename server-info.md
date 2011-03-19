@@ -34,7 +34,8 @@ Start (or stop) jenkins
 
 ### From Pear
 * xdebug
-* phpunit
+* phpunit/PHPUnit
+* phpunit/ppw
 
 (Channels: pear.phpunit.de, components.ez.no, pear.symfony-project.com)
 
