@@ -15,6 +15,14 @@ jenkins.joind.in (you can just put this in your local hosts file)
 * vhost_alias
 (mostly to get the passthru for port 8080)
 
+## Jenkins Configuration
+
+Installed via apt (see [[http://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu]]).  Check if jenkins is running:
+    ps ax | grep jenkins
+
+Start (or stop) jenkins
+    sudo /etc/init.d/jenkins start (or stop)
+
 ## Packages Added
 
 ### From Apt
