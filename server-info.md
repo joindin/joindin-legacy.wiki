@@ -15,6 +15,6 @@ This page details the configuration, setup and various paths for the server belo
 * xdebug
 
 ## Shell accounts
-ccornutt
-lorna
-kevin
+* ccornutt
+* lorna
+* kevin
