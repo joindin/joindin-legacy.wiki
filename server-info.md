@@ -4,6 +4,17 @@ This page details the configuration, setup and various paths for the server belo
 * Platform: Debian Squeeze
 * PHP Version: 5.3.3
 
+## Apache Configuration
+
+### Virtual Hosts
+jenkins.joind.in (you can just put this in your local hosts file)
+
+### Modules Enabled
+* proxy
+* proxy_http
+* vhost_alias
+(mostly to get the passthru for port 8080)
+
 ## Packages Added
 
 ### From Apt
