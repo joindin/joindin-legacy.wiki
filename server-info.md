@@ -13,6 +13,9 @@ This page details the configuration, setup and various paths for the server belo
 
 ### From Pear
 * xdebug
+* phpunit
+
+(Channels: pear.phpunit.de, components.ez.no, pear.symfony-project.com)
 
 ## Shell accounts
 * ccornutt
