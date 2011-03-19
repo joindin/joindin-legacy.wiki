@@ -23,6 +23,8 @@ Installed via apt (see [[http://wiki.jenkins-ci.org/display/JENKINS/Installing+J
 Start (or stop) jenkins
     sudo /etc/init.d/jenkins start (or stop)
 
+Plugins enabled as recommended by PHP Project Wizard, plus the github one.  Pushed a branch called ci-tools to lornajane's repository with some initial build scripts in it (tests currently failing!)
+
 ## Packages Added
 
 ### From Apt
