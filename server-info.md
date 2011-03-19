@@ -22,3 +22,6 @@ This page details the configuration, setup and various paths for the server belo
 * ccornutt
 * lorna
 * kevin
+* jenkins
+
+Use "sudo -s -H -u jenkins" to become the jenkins user at a prompt
