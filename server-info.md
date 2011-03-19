@@ -10,6 +10,7 @@ This page details the configuration, setup and various paths for the server belo
 * php-pear
 * php5-dev
 * sudo
+* sun-java6-jre
 
 ### From Pear
 * xdebug
