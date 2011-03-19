@@ -33,6 +33,7 @@ Start (or stop) jenkins
 * byobu (better screen)
 
 ### From Pear
+Also upgraded pear to 1.9.2
 * xdebug
 * phpunit/PHPUnit
 * phpunit/ppw
