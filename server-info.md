@@ -22,6 +22,7 @@ jenkins.joind.in (you can just put this in your local hosts file)
 * php5-dev
 * sudo
 * sun-java6-jre
+* byobu (better screen)
 
 ### From Pear
 * xdebug
