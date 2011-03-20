@@ -7,7 +7,10 @@ This page details the configuration, setup and various paths for the server belo
 ## Apache Configuration
 
 ### Virtual Hosts
-jenkins.joind.in (you can just put this in your local hosts file)
+jenkins.joind.in
+
+Add this line to your hosts file to access [[http://jenkins.joind.in]]
+    178.208.42.30 jenkins.joind.in
 
 ### Modules Enabled
 * proxy
@@ -48,6 +51,7 @@ Also upgraded pear to 1.9.2
 * PHPDocumentor
 * PHP_CodeSniffer
 * phpunit/PHP_CodeBrowser --alldeps
+* pecl_http
 
 (Channels: pear.phpunit.de, components.ez.no, pear.symfony-project.com, pear.pdepend.org, pear.phpmd.org)
 
