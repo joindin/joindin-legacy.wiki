@@ -39,10 +39,17 @@ Plugins enabled as recommended by PHP Project Wizard, plus the github one.  Push
 ### From Pear
 Also upgraded pear to 1.9.2
 * xdebug
-* phpunit/PHPUnit
+* phpunit/PHPUnit --alldeps
 * phpunit/ppw
+* pdepend/PHP_Depend
+* phpmd/PHP_PMD
+* phpunit/phpcpd
+* phpunit/phploc
+* PHPDocumentor
+* PHP_CodeSniffer
+* phpunit/PHP_CodeBrowser --alldeps
 
-(Channels: pear.phpunit.de, components.ez.no, pear.symfony-project.com)
+(Channels: pear.phpunit.de, components.ez.no, pear.symfony-project.com, pear.pdepend.org, pear.phpmd.org)
 
 ## Shell accounts
 * ccornutt
