@@ -20,18 +20,18 @@ This will give you a directory called "joind.in" on your local machine with the 
 One thing you'll need to do to make things easier to integrate and keep up to date in your fork is to add the main Joind.in repo as a remote reference. This way you can fetch the latest code from the production version and integrate it. So, here's how to set that up:
 
 ```bash
-git remote add joindin-main https://github.com/joindin/joind.in.git
+git remote add upstream https://github.com/joindin/joind.in.git
 git remote   (this will list out your remotes, showing the new one we added)
 ```
 
 Then, when you need to pull the latest from the main Joind.in repo, you just fetch and merge the master branch:
 
 ```bash
-git fetch joindin-master
-git merge joindin-master/master
+git fetch upstream
+git merge upstream/master
 ```
 
-You can also use *git pull joindin-master master* if you want it all in one step.
+You can also use *git pull upstream master* if you want it all in one step.
 
 **3. Making a branch for your changes**
 
