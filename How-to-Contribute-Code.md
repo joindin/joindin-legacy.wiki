@@ -67,5 +67,6 @@ This pushes everything in that branch up. Then you can go back over to the main 
 
 That lets us know that there's something new from you that needs to be pulled in. We'll review it and get back to you about it if we have any questions. Otherwise, we'll integrate it and let you know when it's in!
 
-**The End***
+**The End**
+
 Hope this guide helps you get started in contributing to the Joind.in project! If you still have questions, don't hesitate to send an email over to info@joind.in and we'll get back to you.  You can also grab us on IRC - we're in #joind.in on freenode
