@@ -49,14 +49,6 @@ h3.  OAuth Support
 
 p. A future API version will support OAuth for all calls which require authentication (much of the API is public so doesn't need auth).  At the same time we'll introduce API keys (implied by consumer keys in OAuth).  An important consideration is the use that the site makes of the API and how to handle auth for that.
 
-h3.  Tagging to Group Events
-
-p. Add tags for events, so that user groups can have tags and so group their events together.  Need to add a way of filtering the events list by a tag too - this feature comes out of the "User Group Pages" thread on the features mailing list.
-
-h3.  Anonymous Commenters Cannot Rate Talks
-
-p. Due to abuse of the anonymous commenting feature, we will alter this so that unauthorised users can comment but not rate talks.  As well as adding this on the comments page, we need to take this into account everywhere that the comments or their totals are used on the site.  The API accepts commenting and displays talk ratings and comments, so this will also need update.  Our API consumers also need to be notified and those applications updated.
-
 h2. Distant Future Changes
 
 h3. Call for Papers
