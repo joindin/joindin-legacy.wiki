@@ -10,7 +10,7 @@ For the sake of the rest of the examples in this guide, we're going to assume yo
 Now, we want to grab the latest from this newly created repository and pull it down to your local machine. Getting the latest code from your repo is simple, just clone it:
 
 ```bash
-git clone git://github.com/joindin/joind.in.git
+git clone git://github.com/arthurdent/joind.in.git
 cd joind.in
 ```
 This will give you a directory called "joind.in" on your local machine with the latest checkout from your fork of the main Joind.in repo. **Note:** this is *not* a direct reference to the main Joind.in repo. When you make changes in your fork, you'll need to let us know about it so we can pull it over....but that's later in the process.
