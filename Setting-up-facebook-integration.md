@@ -10,3 +10,7 @@ Please note that with the application above you should set the 'App Domain' and 
 ### For example
 
 If you have a local test setup mapped to http://my.joindin.url ad you create your account then the 'App Domain' field should read 'my.joindin.url' and the 'Website URL' should read 'http://my.joindin.url' 
+
+### Settings for the Live Joind.in account
+
+The app for the joind.in production environment is currently managed from Lorna her facebook account.
