@@ -15,3 +15,6 @@ The best way to do this would be to do it in a few steps, going onto the next on
 Notes:
 - The idea of having a 'parent' event which has the recurring events as sub-events was considered but quickly discounted, because meta-comments can quickly become out-dated (comments about the venue are useless once the venue changes)
 - Extra fields can be added to link the events together (next in series/previous in series), to add UI niceness to allow the visitor to easily browse between the events
+
+
+Note that [JOINDIN-234](https://joindin.jira.com/browse/JOINDIN-234) is the issue that tracks any work on this plan.
