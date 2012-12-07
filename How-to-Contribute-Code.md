@@ -60,7 +60,7 @@ The number in that line should match the filename of your new patch number - che
 When you have finished making your changes, you'll need to push up your changes to your fork so we can grab them. With them all committed, push them:
 
 ```bash
-git push origin joindin-42
+git push upstream joindin-42
 ```
 
 This pushes everything in that branch up. Then you can go back over to the main Joind.in github page and issue a pull request from there.  Tell us what you want us to merge and what it does/fixes, and one of us will pick it up.
