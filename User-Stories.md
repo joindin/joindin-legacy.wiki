@@ -4,17 +4,17 @@ User stories outlining examples of real requirements that Joind.in users have se
 
 ***
 
-As an attendee at a conference that is currently running
-Where the internet connection isn't very good
-I want to very quickly see what the next talks are
-So that I can decide where I should go next
+    As an attendee at a conference that is currently running
+    Where the internet connection isn't very good
+    I want to very quickly see what the next talks are
+    So that I can decide where I should go next
 
-As an attendee of a conference that is currently running
-Where the internet connection isn't very good
-I want to access a talk I am watching, or have just seen
-So that I can see how other attendees feel about the talk
+    As an attendee of a conference that is currently running
+    Where the internet connection isn't very good
+    I want to access a talk I am watching, or have just seen
+    So that I can see how other attendees feel about the talk
 
-As an attendee of a past conference
-Where I largely control my own internet connection
-I want to access the event I have just attended
-So that I can rate and review the events and its talks at my leisure
+    As an attendee of a past conference
+    Where I largely control my own internet connection
+    I want to access the event I have just attended
+    So that I can rate and review the events and its talks at my leisure
