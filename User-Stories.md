@@ -18,3 +18,13 @@ User stories outlining examples of real requirements that Joind.in users have se
     Where I largely control my own internet connection
     I want to access the event I have just attended
     So that I can rate and review the events and its talks at my leisure
+
+***
+
+As a conference attendee
+* I want to know to easily see what talks are when, and where
+* I want to choose in advance which talks I'm interested in, and on the day of, easily see what they are
+
+As a conference organizer
+* I want help organizing my sessions and tracks
+* I want to be able to contact speakers from other conferences easily, to invite them to speak at mine
