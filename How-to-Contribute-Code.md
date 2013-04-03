@@ -63,7 +63,7 @@ When you have finished making your changes, you'll need to push up your changes 
 git push origin my_new_code
 ```
 
-This pushes everything in that branch up. Then you can go back over to the main Joind.in github page and issue a pull request from there.  Tell us what you want us to merge and what it does/fixes, and one of us will pick it up.
+This pushes everything in that branch up. Then you can go back to your forked Joind.in github page and issue a pull request from there.  Tell us what you want us to merge and what it does/fixes, and one of us will pick it up.
 
 That lets us know that there's something new from you that needs to be pulled in. We'll review it and get back to you about it if we have any questions. Otherwise, we'll integrate it and let you know when it's in!
 
