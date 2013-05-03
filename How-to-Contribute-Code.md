@@ -47,13 +47,7 @@ If you're working on an issue in the Issues list for the main Joind.in repo, use
 
 **4. Database Patches**
 
-If you need to include a new patch, then create the SQL needed and add it to the next patch number in the /doc/db directory.  You need to include a line that looks like this at the end of your script:
-
-```sql
-INSERT INTO patch_history SET patch_number = 17;  
-```
-
-The number in that line should match the filename of your new patch number - check out the existing database patches in the project for examples.
+Database patching is now handled in the API repository, see the README of that project for more information
 
 **4. Push your code and make a pull request**
 
