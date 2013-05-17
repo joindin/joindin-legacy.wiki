@@ -47,7 +47,7 @@ If you're working on an issue in the Issues list for the main Joind.in repo, use
 
 **4. Database Patches**
 
-Database patching is now handled in the API repository, see the README of that project for more information
+Database patching is now handled in the API repository, see the README of that project for more information. If you are using Vagrant this is probably done automatically for you; refer to the README of the joind.in project to see if you need to complete this step.
 
 **4. Push your code and make a pull request**
 
