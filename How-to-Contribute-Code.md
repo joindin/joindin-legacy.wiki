@@ -63,7 +63,7 @@ That lets us know that there's something new from you that needs to be pulled in
 
 **Minimum PHP Version**
 
-Please be aware that the productions servers currently run PHP 5.5.x, and all patches should be created with this version in mind.
+Please be aware that the productions servers currently run PHP 5.6.x, and all patches should be created with this version in mind.
 
 **The End**
 
